@@ -1,0 +1,50 @@
+{
+  "project": "尤湖沿数据中心",
+  "schema_version": 1,
+  "updated_at": "2026-12-05",
+  "target_clients": [
+    "影视仓（优先验证）",
+    "支持相同 Spider 协议的 TVBox 分支（逐一验证）"
+  ],
+  "runtime": {
+    "format": "Java JAR",
+    "config_format": "TVBox/FongMi-style JSON",
+    "status": "not_provided",
+    "note": "当前尚未取得并验证与目标客户端兼容的爬虫 JAR，因此不提供虚构下载地址。"
+  },
+  "spiders": [
+    {
+      "id": "gulu",
+      "name": "咕噜",
+      "class_name": "csp_Gulu",
+      "type": 3,
+      "source_reference": "https://github.com/qist/tvbox/blob/bc6f99c763d2e4250ec4ca951689720b23aded45/jsm.json",
+      "status": "untested",
+      "jar_required": true,
+      "ext_verified": false,
+      "playback_verified": false,
+      "notes": "公开配置中出现该类名；仍需核实 JAR 是否包含该类及目标客户端兼容性。"
+    },
+    {
+      "id": "ju-zhi",
+      "name": "橘汁",
+      "class_name_candidates": [
+        "csp_AppDrama",
+        "csp_AppDrama2"
+      ],
+      "type": 3,
+      "source_reference": "https://github.com/Lightconer/tvbox-ysc-config",
+      "status": "untested",
+      "jar_required": true,
+      "ext_verified": false,
+      "playback_verified": false,
+      "notes": "公开配置线索存在不同类名及扩展参数版本；未核验参数完整性，不直接写入可用配置。"
+    }
+  ],
+  "status_legend": {
+    "untested": "尚未实测",
+    "working": "最近完成客户端搜索与播放验证",
+    "unstable": "部分功能不稳定",
+    "offline": "已确认失效"
+  }
+}
