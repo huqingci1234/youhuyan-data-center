@@ -1,0 +1,27 @@
+{
+  "spider": "",
+  "wallpaper": "https://www.loliapi.com/acg/",
+  "sites": [],
+  "lives": [],
+  "parses": [
+    {
+      "name": "网页嗅探",
+      "type": 3,
+      "url": "Web"
+    }
+  ],
+  "flags": [
+    "youku",
+    "优酷",
+    "qq",
+    "腾讯",
+    "iqiyi",
+    "爱奇艺",
+    "qiyi",
+    "mgtv",
+    "芒果",
+    "bilibili",
+    "哔哩哔哩"
+  ],
+  "注意": "这是可导入的基础配置框架。sites 暂为空；已验证且符合免网盘要求的站点源加入后才可搜索和播放。不要把未测试来源标记为可用。"
+}
