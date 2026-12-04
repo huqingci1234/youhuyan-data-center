@@ -14,6 +14,15 @@
       "count": 34,
       "status": "untested",
       "notes": "从公开聚合配置中提取；未逐条验证播放，亦未能保证每个站点均无网盘线路。后续逐项检测后再更新状态。"
+    },
+    {
+      "id": "custom-spider-001",
+      "name": "自定义爬虫清单（咕噜、橘汁）",
+      "file": "spider/manifest.json",
+      "format": "TVBox / 影视仓 JSON + Java JAR",
+      "status": "untested",
+      "count": 2,
+      "notes": "已登记公开配置线索；尚未取得并验证兼容 JAR、橘汁扩展参数及实际搜索播放功能，不代表可直接导入即用。"
     }
   ]
 }
