@@ -2,5 +2,18 @@
   "project": "尤湖沿数据中心",
   "version": 1,
   "updated_at": "2026-12-05",
-  "sources": []
+  "sources": [
+    {
+      "id": "public-cms-001",
+      "name": "公开仓库 CMS 站点集合",
+      "file": "config.json",
+      "upstream": "https://github.com/Lightconer/tvbox-ysc-config",
+      "upstream_file": "output/单仓聚合.json",
+      "format": "TVBox/FongMi single config",
+      "filter": "仅保留 type=1 标准 CMS 站点，按 API URL 去重",
+      "count": 34,
+      "status": "untested",
+      "notes": "从公开聚合配置中提取；未逐条验证播放，亦未能保证每个站点均无网盘线路。后续逐项检测后再更新状态。"
+    }
+  ]
 }
