@@ -48,3 +48,13 @@
 ## 更新方式
 
 配置更新后，客户端重新加载远程 JSON 即可获取新配置；若爬虫逻辑或客户端接口发生变化，还必须同步更新兼容的 JAR。仓库不会把“JSON 已更新”误报成“爬虫已更新”。
+
+## AVBox 自动维护后台
+
+- **运行与手动执行：** [GitHub Actions 巡检后台](https://github.com/huqingci1234/youhuyan-data-center/actions/workflows/avbox-maintenance.yml)
+- **巡检报告：** [avbox-health.json](https://raw.githubusercontent.com/huqingci1234/youhuyan-data-center/main/avbox-health.json)
+- **客户端订阅：** [avbox-vod.json](https://raw.githubusercontent.com/huqingci1234/youhuyan-data-center/main/avbox-vod.json)
+
+后台每 6 小时运行一次，也支持在 Actions 页面手动运行。巡检脚本会检查可从配置中识别出的站点地址；若发现明确失效的地址组，会尝试从最近 15 天内更新的公开 TVBox 配置中补入新的 type=3、标注 4K/高清/超清的候选源。现有源不会自动删除或改名，补源前会去重并校验 JSON 结构。
+
+**检测边界：** 部分 CSP 爬虫没有可直接探测的 URL，会列为 unknown；HTTP 连通不等于客户端能搜索、取播放地址或正常播放，也不等于实际视频达到 4K。候选源需在 AVBox 真机复测。GitHub Actions 定时任务可能因平台排队而延迟，不承诺“失效瞬间”自动修复。
