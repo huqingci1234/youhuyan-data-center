@@ -9,6 +9,7 @@
 ## 文件说明
 
 - `config.json`：现有标准 CMS 站点配置（type=1）。
+- `my.json`：免扫 4K 与大众影视资源配置，保留上游 TVBox/FongMi JSON 结构。
 - `catalog.json`：统一来源目录。
 - `spider/manifest.json`：自定义爬虫清单，记录客户端运行要求、来源和验证状态。
 - `spider/README.md`：爬虫程序的接入与更新说明。
