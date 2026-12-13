@@ -36,9 +36,9 @@ def probe(url):
     try:
         req=Request(url, headers={"User-Agent":"Mozilla/5.0 YouhuyanHealth/1.0", "Range":"bytes=0-512"})
         with urlopen(req, timeout=8) as r:
-            return 200 <= r.status < 500
-    except HTTPError as e:
-        return 200 <= e.code < 500
+            return 200 <= r.status < 400
+    except HTTPError:
+        return False
     except Exception:
         return False
 
