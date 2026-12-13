@@ -10,6 +10,7 @@
 
 - `config.json`：现有标准 CMS 站点配置（type=1）。
 - `my.json`：免扫 4K 与大众影视资源配置，保留上游 TVBox/FongMi JSON 结构。
+- `avbox-vod.json`：AVBox 纯点播配置，仅保留 type=3 点播爬虫源，移除直播配置和 CMS 采集源；含橘汁及多条 4K 候选源。
 - `catalog.json`：统一来源目录。
 - `spider/manifest.json`：自定义爬虫清单，记录客户端运行要求、来源和验证状态。
 - `spider/README.md`：爬虫程序的接入与更新说明。
@@ -24,6 +25,8 @@
 4. 先以影视仓为主要兼容目标，再对支持相同 Spider 协议的 TVBox 分支逐一验证。
 
 咕噜（`csp_Gulu`）和橘汁（`csp_AppDrama` / `csp_AppDrama2`）已列入待接入清单。**目前只是登记了公开配置线索，尚未验证所需 JAR、扩展参数和实际播放，不能当作可直接导入即用。**
+
+`avbox-vod.json` 是单独的 AVBox 纯点播配置，来源快照取自 2026-12-13 更新的公开 TVBox 配置；目前已完成 JSON 结构检查，但没有在 AVBox 客户端逐条搜索、播放验证。公开快照中未找到可核验的“豆丁免扫”爬虫条目，因此没有伪造添加。
 
 ## 使用原则
 
