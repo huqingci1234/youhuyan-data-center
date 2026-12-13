@@ -1,7 +1,7 @@
 {
   "project": "尤湖沿数据中心",
   "version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-13",
   "sources": [
     {
       "id": "public-cms-001",
@@ -23,6 +23,18 @@
       "status": "untested",
       "count": 2,
       "notes": "已登记公开配置线索；尚未取得并验证兼容 JAR、橘汁扩展参数及实际搜索播放功能，不代表可直接导入即用。"
+    },
+    {
+      "id": "curated-4k-general-001",
+      "name": "免扫4K及大众影视资源配置",
+      "file": "my.json",
+      "upstream": "https://github.com/apaodh/apaodh",
+      "upstream_file": "backups/my.json",
+      "format": "TVBox/FongMi single config",
+      "filter": "保留上游原始结构；当前按名称、key、api 检查未发现明显 CMS 采集接口",
+      "count": 104,
+      "status": "untested",
+      "notes": "从公开配置复制的独立资源文件；尚未逐条验证搜索与播放，更新前需重新筛查上游内容。"
     }
   ]
 }
