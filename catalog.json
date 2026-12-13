@@ -35,6 +35,19 @@
       "count": 104,
       "status": "untested",
       "notes": "从公开配置复制的独立资源文件；尚未逐条验证搜索与播放，更新前需重新筛查上游内容。"
+    },
+    {
+      "id": "avbox-vod-001",
+      "name": "AVBox 纯点播配置（4K + 高清 + APP 点播）",
+      "file": "avbox-vod.json",
+      "upstream": "https://github.com/qist/tvbox",
+      "upstream_file": "jsm.json",
+      "upstream_updated_at": "2026-12-13",
+      "format": "TVBox-compatible type=3 single config",
+      "filter": "仅保留 59 条 type=3 点播爬虫；删除 lives、CMS type=1、相对路径 JS/PY 站点及非点播类别",
+      "count": 59,
+      "status": "untested",
+      "notes": "包含橘汁及玩偶、木偶、蜡笔、闪电、多多、虎斑、花卷、种子、七味、立播、指南、茉莉、泡沫等4K候选源，以及常规高清和动漫点播。使用上游 Spider JAR；尚未在 AVBox 实测，4K为来源标称/分类，不代表每条均可播放4K。未找到可核验的豆丁免扫条目，未伪造添加。"
     }
   ]
 }
