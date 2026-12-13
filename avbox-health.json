@@ -1,0 +1,7 @@
+{
+  "status": "pending_first_run",
+  "checked_at": null,
+  "config": "avbox-vod.json",
+  "total_sources": 59,
+  "note": "等待 GitHub Actions 首次巡检；type=3 接口的 HTTP 连通性不等于真机搜索/播放成功，4K 标识也不等于逐片 4K 实测。"
+}
