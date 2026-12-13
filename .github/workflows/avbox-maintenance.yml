@@ -1,0 +1,38 @@
+name: AVBox 点播源巡检与补源
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/avbox_maintenance.py"
+      - ".github/workflows/avbox-maintenance.yml"
+permissions:
+  contents: write
+concurrency:
+  group: avbox-vod-maintenance
+  cancel-in-progress: false
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check and maintain
+        run: python scripts/avbox_maintenance.py
+      - name: Commit changes
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add avbox-vod.json avbox-health.json
+            git commit -m "chore(avbox): health check and replenish VOD sources"
+            git push
+          else
+            echo "No changes"
+          fi
