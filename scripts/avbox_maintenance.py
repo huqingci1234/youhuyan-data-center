@@ -96,8 +96,8 @@ def main():
     # Never overwrite the live config with malformed or empty data.
     encoded=json.dumps(current,ensure_ascii=False,indent=2)+"\n"
     parsed=json.loads(encoded)
-    if not parsed.get("sites") or any(s.get("type") != 3 for s in parsed["sites"]):
-        raise ValueError("输出结构检查失败，拒绝写入")
+    if not parsed.get("sites") or any(s.get("type") not in (1, 3) for s in parsed["sites"]):
+        raise ValueError("输出结构检查失败：仅允许标准 CMS type=1 与 Spider type=3")
     with open(CONFIG,"w",encoding="utf-8") as f: f.write(encoded)
     with open(REPORT,"w",encoding="utf-8") as f: json.dump(report,f,ensure_ascii=False,indent=2); f.write("\n")
     print(json.dumps(report,ensure_ascii=False,indent=2))
