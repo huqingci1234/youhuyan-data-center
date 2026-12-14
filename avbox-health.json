@@ -1,7 +1,115 @@
 {
-  "status": "pending_first_run",
-  "checked_at": null,
+  "checked_at": "2026-12-14T04:39:33.220840+00:00",
   "config": "avbox-vod.json",
   "total_sources": 59,
-  "note": "等待 GitHub Actions 首次巡检；type=3 接口的 HTTP 连通性不等于真机搜索/播放成功，4K 标识也不等于逐片 4K 实测。"
+  "policy": "只做HTTP连通性和JSON结构检查；不代表真机搜索/播放或4K画质实测",
+  "failed_endpoints": [
+    {
+      "key": "热播影视",
+      "urls": [
+        "http://v.rbotv.cn"
+      ]
+    },
+    {
+      "key": "师兄",
+      "urls": [
+        "http://appp.dsx.ac/ndsx.php"
+      ]
+    },
+    {
+      "key": "玩偶",
+      "urls": [
+        "https://www.wogg.live",
+        "https://woggpan.888484.xyz",
+        "https://wogg.xxooo.cf",
+        "https://woggpan.xxooo.cf"
+      ]
+    },
+    {
+      "key": "蜡笔",
+      "urls": [
+        "https://www.fmcf.fun",
+        "https://www.mmpanpan.site",
+        "http://tvpanpan.site",
+        "http://www.tvpanpan.site"
+      ]
+    },
+    {
+      "key": "虎斑",
+      "urls": [
+        "http://xhban.xyz",
+        "http://38.76.197.172:16969"
+      ]
+    },
+    {
+      "key": "种子",
+      "urls": [
+        "https://seedog.cc",
+        "https://seeduck.cc",
+        "https://hubdog.cc"
+      ]
+    },
+    {
+      "key": "七味",
+      "urls": [
+        "https://www.75avi.com",
+        "https://www.75mkv.com",
+        "https://www.75dvd.com",
+        "https://www.75film.com",
+        "https://www.75dyw.com"
+      ]
+    },
+    {
+      "key": "立播",
+      "urls": [
+        "https://libvio.host",
+        "https://www.libvio.to",
+        "https://libviobd.com"
+      ]
+    },
+    {
+      "key": "厂长影视",
+      "urls": [
+        "https://www.4kcz.com"
+      ]
+    },
+    {
+      "key": "金牌影视",
+      "urls": [
+        "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
+      ]
+    }
+  ],
+  "unknown_sources": [
+    "快映fox",
+    "一起影视",
+    "咕噜",
+    "韩圈",
+    "搬运",
+    "爱盼",
+    "移动",
+    "即刻",
+    "双星",
+    "卡卡",
+    "看剧",
+    "懂片",
+    "星辰影视",
+    "独播影视",
+    "爱看机器人",
+    "1905",
+    "赏月动漫",
+    "稀饭动漫",
+    "巴士动漫",
+    "吉里动漫",
+    "花子动漫",
+    "漫国动漫",
+    "美剧迷",
+    "电影港"
+  ],
+  "added_sources": [],
+  "upstream_checked": true,
+  "upstream_commit_date": "2026-12-13T05:29:10Z",
+  "candidate_count": 0,
+  "failed_endpoint_groups": 10,
+  "total_sources_after": 59
 }
