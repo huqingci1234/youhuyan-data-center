@@ -38,16 +38,16 @@
     },
     {
       "id": "avbox-vod-001",
-      "name": "AVBox 纯点播配置（4K + 高清 + APP 点播）",
+      "name": "通用影视 JSON（标准 CMS + Spider 混合配置）",
       "file": "avbox-vod.json",
       "upstream": "https://github.com/qist/tvbox",
       "upstream_file": "jsm.json",
       "upstream_updated_at": "2026-12-13",
-      "format": "TVBox-compatible type=3 single config",
-      "filter": "仅保留 59 条 type=3 点播爬虫；删除 lives、CMS type=1、相对路径 JS/PY 站点及非点播类别",
-      "count": 59,
+      "format": "TVBox/FongMi-style mixed JSON: type=1 CMS + type=3 Spider",
+      "filter": "合并 config.json 中不重复的标准 type=1 CMS 源与原有 59 条 type=3 Spider 源；保留原订阅地址",
+      "count": 114,
       "status": "untested",
-      "notes": "包含橘汁及玩偶、木偶、蜡笔、闪电、多多、虎斑、花卷、种子、七味、立播、指南、茉莉、泡沫等4K候选源，以及常规高清和动漫点播。使用上游 Spider JAR；尚未在 AVBox 实测，4K为来源标称/分类，不代表每条均可播放4K。未找到可核验的豆丁免扫条目，未伪造添加。"
+      "notes": "包含55条标准CMS与59条Spider点播源。type=1兼容面更广；type=3仍依赖客户端Spider协议及匹配JAR。未在所有客户端逐条搜索播放验证，不能承诺所有JSON播放器完全兼容。"
     }
   ]
 }
