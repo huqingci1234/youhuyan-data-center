@@ -1,170 +1,1240 @@
 {
-  "checked_at": "2026-12-14T21:43:31.004167+00:00",
+  "checked_at": "2026-12-15T15:46:04.137801+00:00",
   "config": "avbox-vod.json",
   "total_sources": 114,
-  "policy": "只做HTTP连通性和JSON结构检查；不代表真机搜索/播放或4K画质实测",
-  "failed_endpoints": [
+  "source_type_counts": {
+    "type_1_cms": 55,
+    "type_3_spider": 59
+  },
+  "validation": {
+    "json_parse": "passed",
+    "schema_errors": []
+  },
+  "health_policy": "HTTP 连通性不等于 API 可用、搜索成功、播放成功或 4K 实测；unknown 表示未提取到可探测 URL。",
+  "sources": [
     {
       "key": "热播影视",
-      "urls": [
-        "http://v.rbotv.cn"
-      ]
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "http://v.rbotv.cn",
+          "reachable": false,
+          "error": "RemoteDisconnected"
+        }
+      ],
+      "status": "unreachable"
+    },
+    {
+      "key": "快映fox",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "一起影视",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "咕噜",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "布布",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://323433ssdfd.top",
+          "reachable": true,
+          "http_status": 206
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "马猴影视",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://skykb.com",
+          "reachable": true,
+          "http_status": 206
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "韩圈",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
     },
     {
       "key": "师兄",
-      "urls": [
-        "http://appp.dsx.ac/ndsx.php"
-      ]
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "http://appp.dsx.ac/ndsx.php",
+          "reachable": false,
+          "error": "RemoteDisconnected"
+        }
+      ],
+      "status": "unreachable"
+    },
+    {
+      "key": "剧圈99",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "http://124.221.3.182:19987/app/bn",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "半日99",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "http://103.217.190.91:19987/app/bn",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "天堂",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
+          "reachable": true,
+          "http_status": 206
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "橘汁",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
+          "reachable": true,
+          "http_status": 206
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "华谊",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
+          "reachable": true,
+          "http_status": 206
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "苹果",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+          "reachable": true,
+          "http_status": 206
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "蓝鹰",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "http://103.217.190.91:5566",
+          "reachable": true,
+          "http_status": 206
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "蓝鸟",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "茉莉Get",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
     },
     {
       "key": "玩偶",
-      "urls": [
-        "https://www.wogg.live",
-        "https://woggpan.888484.xyz",
-        "https://wogg.xxooo.cf",
-        "https://woggpan.xxooo.cf"
-      ]
+      "type": 3,
+      "endpoint_count": 4,
+      "checks": [
+        {
+          "url": "https://www.wogg.live",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://woggpan.888484.xyz",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://wogg.xxooo.cf",
+          "reachable": false,
+          "error": "URLError"
+        },
+        {
+          "url": "https://woggpan.xxooo.cf",
+          "reachable": false,
+          "error": "URLError"
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "快映",
+      "type": 3,
+      "endpoint_count": 2,
+      "checks": [
+        {
+          "url": "http://xsayang.fun",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "http://38.76.197.172:12521",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "木偶",
+      "type": 3,
+      "endpoint_count": 4,
+      "checks": [
+        {
+          "url": "https://123.666291.xyz",
+          "reachable": false,
+          "error": "RemoteDisconnected"
+        },
+        {
+          "url": "https://666.666291.xyz",
+          "reachable": false,
+          "error": "RemoteDisconnected"
+        },
+        {
+          "url": "https://www.muou.site",
+          "reachable": true,
+          "http_status": 206
+        },
+        {
+          "url": "https://www.muou.asia",
+          "reachable": false,
+          "error": "URLError"
+        }
+      ],
+      "status": "reachable"
     },
     {
       "key": "蜡笔",
-      "urls": [
-        "https://www.fmcf.fun",
-        "https://www.mmpanpan.site",
-        "http://tvpanpan.site",
-        "http://www.tvpanpan.site"
-      ]
+      "type": 3,
+      "endpoint_count": 4,
+      "checks": [
+        {
+          "url": "https://www.fmcf.fun",
+          "reachable": false,
+          "error": "URLError"
+        },
+        {
+          "url": "https://www.mmpanpan.site",
+          "reachable": true,
+          "http_status": 500,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "http://tvpanpan.site",
+          "reachable": true,
+          "http_status": 500,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "http://www.tvpanpan.site",
+          "reachable": true,
+          "http_status": 500,
+          "note": "HTTP error response; API not verified"
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "闪电",
+      "type": 3,
+      "endpoint_count": 2,
+      "checks": [
+        {
+          "url": "http://oo.sduc.site",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "http://sd.sduc.site",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "多多",
+      "type": 3,
+      "endpoint_count": 3,
+      "checks": [
+        {
+          "url": "https://tv.yydsys.top",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://tv.yydsys.cc",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://tv.214521.xyz",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
     },
     {
       "key": "虎斑",
-      "urls": [
-        "http://xhban.xyz",
-        "http://38.76.197.172:16969"
-      ]
+      "type": 3,
+      "endpoint_count": 2,
+      "checks": [
+        {
+          "url": "http://xhban.xyz",
+          "reachable": false,
+          "error": "RemoteDisconnected"
+        },
+        {
+          "url": "http://38.76.197.172:16969",
+          "reachable": false,
+          "error": "RemoteDisconnected"
+        }
+      ],
+      "status": "unreachable"
+    },
+    {
+      "key": "花卷",
+      "type": 3,
+      "endpoint_count": 2,
+      "checks": [
+        {
+          "url": "https://www.hjzhencai.top",
+          "reachable": false,
+          "error": "RemoteDisconnected"
+        },
+        {
+          "url": "https://www.huanjuanwp.shop",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
     },
     {
       "key": "种子",
-      "urls": [
-        "https://seedog.cc",
-        "https://seeduck.cc",
-        "https://hubdog.cc"
-      ]
+      "type": 3,
+      "endpoint_count": 3,
+      "checks": [
+        {
+          "url": "https://seedog.cc",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://seeduck.cc",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://hubdog.cc",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        }
+      ],
+      "status": "reachable"
     },
     {
       "key": "七味",
-      "urls": [
-        "https://www.75avi.com",
-        "https://www.75mkv.com",
-        "https://www.75dvd.com",
-        "https://www.75film.com",
-        "https://www.75dyw.com"
-      ]
+      "type": 3,
+      "endpoint_count": 5,
+      "checks": [
+        {
+          "url": "https://www.75avi.com",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://www.75mkv.com",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://www.75dvd.com",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://www.75film.com",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://www.75dyw.com",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        }
+      ],
+      "status": "reachable"
     },
     {
       "key": "立播",
-      "urls": [
-        "https://libvio.host",
-        "https://www.libvio.to",
-        "https://libviobd.com"
-      ]
+      "type": 3,
+      "endpoint_count": 3,
+      "checks": [
+        {
+          "url": "https://libvio.host",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://www.libvio.to",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://libviobd.com",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "搬运",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "指南",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://4kzn.com",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "茉莉",
+      "type": 3,
+      "endpoint_count": 2,
+      "checks": [
+        {
+          "url": "https://www.hdmoli.me",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://www.hdmoli.org",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "泡沫",
+      "type": 3,
+      "endpoint_count": 5,
+      "checks": [
+        {
+          "url": "https://pomo.mom",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://pomo4k.mom",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://www.omo1.cc",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://www.omo2.cc",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://www.omo3.cc",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "爱盼",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "移动",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "即刻",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "双星",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "卡卡",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "看剧",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "懂片",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "星辰影视",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "旺旺影视",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://vip.wwgz.cn:5200",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "独播影视",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "瓜子影视",
+      "type": 3,
+      "endpoint_count": 9,
+      "checks": [
+        {
+          "url": "https://sdapi.wjwyms.com",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://apinew.uozvr.com",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://api.w32z7vtd.com",
+          "reachable": true,
+          "http_status": 206
+        },
+        {
+          "url": "https://apinew.qksov.com",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://apinew.qwepe.com",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://gzapi.45366fut.com",
+          "reachable": true,
+          "http_status": 206
+        },
+        {
+          "url": "https://gzapi.n55zw7th.com",
+          "reachable": true,
+          "http_status": 206
+        },
+        {
+          "url": "https://gzapi.tt9butrf.com",
+          "reachable": true,
+          "http_status": 206
+        },
+        {
+          "url": "https://gzapi.unggfd5u.com",
+          "reachable": true,
+          "http_status": 206
+        }
+      ],
+      "status": "reachable"
     },
     {
       "key": "厂长影视",
-      "urls": [
-        "https://www.4kcz.com"
-      ]
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://www.4kcz.com",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        }
+      ],
+      "status": "reachable"
     },
     {
       "key": "金牌影视",
-      "urls": [
-        "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-      ]
+      "type": 3,
+      "endpoint_count": 3,
+      "checks": [
+        {
+          "url": "https://www.sunnafh.com",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://m.sizhengxt.com",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        },
+        {
+          "url": "https://m.jiabaide.cn",
+          "reachable": true,
+          "http_status": 403,
+          "note": "HTTP error response; API not verified"
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "爱看机器人",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "1905",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "番社动漫",
+      "type": 3,
+      "endpoint_count": 2,
+      "checks": [
+        {
+          "url": "https://dora.xiaoxinbk.com/",
+          "reachable": true,
+          "http_status": 200
+        },
+        {
+          "url": "https://www.dora-video.cn/search/sy/?niandai={year",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "赏月动漫",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "稀饭动漫",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "巴士动漫",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "吉里动漫",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "花子动漫",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "漫国动漫",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "荐片",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://www.zxfmj.com",
+          "reachable": true,
+          "http_status": 206
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "New6v",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://www.xb6v.com",
+          "reachable": true,
+          "http_status": 206
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "美剧迷",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "迅雷吧",
+      "type": 3,
+      "endpoint_count": 1,
+      "checks": [
+        {
+          "url": "https://xunlei8.me",
+          "reachable": true,
+          "http_status": 200
+        }
+      ],
+      "status": "reachable"
+    },
+    {
+      "key": "电影港",
+      "type": 3,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s1",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s2",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s3",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s4",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s5",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s6",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s7",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s8",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s9",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s10",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s11",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s12",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s13",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s14",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s15",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s16",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s17",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s18",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s19",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s21",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s22",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s23",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s24",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s25",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s26",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s27",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s28",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s29",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s30",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s31",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s32",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "s33",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "csp_小胡",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "csp_SNzy",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "taopian",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "csp_非凡资源",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "量子资源",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "49zy",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "feisu",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "奇虎资源",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "可可资源",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "虎牙",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "暴风采集",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "百度",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "MV_vod",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "天涯采集",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "非凡",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "建安采集",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "xiaoma_电影天堂",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "闪电资源",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "新浪资源",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "小胡",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "初恋资源",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "熊掌",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
+    },
+    {
+      "key": "ikunzy",
+      "type": 1,
+      "endpoint_count": 0,
+      "checks": [],
+      "status": "unknown"
     }
   ],
-  "unknown_sources": [
-    "快映fox",
-    "一起影视",
-    "咕噜",
-    "韩圈",
-    "搬运",
-    "爱盼",
-    "移动",
-    "即刻",
-    "双星",
-    "卡卡",
-    "看剧",
-    "懂片",
-    "星辰影视",
-    "独播影视",
-    "爱看机器人",
-    "1905",
-    "赏月动漫",
-    "稀饭动漫",
-    "巴士动漫",
-    "吉里动漫",
-    "花子动漫",
-    "漫国动漫",
-    "美剧迷",
-    "电影港",
-    "s1",
-    "s2",
-    "s3",
-    "s4",
-    "s5",
-    "s6",
-    "s7",
-    "s8",
-    "s9",
-    "s10",
-    "s11",
-    "s12",
-    "s13",
-    "s14",
-    "s15",
-    "s16",
-    "s17",
-    "s18",
-    "s19",
-    "s21",
-    "s22",
-    "s23",
-    "s24",
-    "s25",
-    "s26",
-    "s27",
-    "s28",
-    "s29",
-    "s30",
-    "s31",
-    "s32",
-    "s33",
-    "csp_小胡",
-    "csp_SNzy",
-    "taopian",
-    "csp_非凡资源",
-    "量子资源",
-    "49zy",
-    "feisu",
-    "奇虎资源",
-    "可可资源",
-    "虎牙",
-    "暴风采集",
-    "百度",
-    "MV_vod",
-    "天涯采集",
-    "非凡",
-    "建安采集",
-    "xiaoma_电影天堂",
-    "闪电资源",
-    "新浪资源",
-    "小胡",
-    "初恋资源",
-    "熊掌",
-    "ikunzy"
-  ],
-  "added_sources": [],
-  "upstream_checked": true,
-  "upstream_commit_date": "2026-12-14T05:32:17Z",
-  "candidate_count": 0,
-  "failed_endpoint_groups": 10,
-  "total_sources_after": 114
+  "auto_import": "disabled: 新源必须先经过接口结构、广告跳转、搜索和播放专项验证，不因名称含4K而自动加入。",
+  "config_modified": false
 }
