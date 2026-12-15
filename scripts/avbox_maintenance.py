@@ -3,7 +3,7 @@
 import json, os, re
 from datetime import datetime, timezone
 from urllib.request import Request, urlopen
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "avbox-vod.json")
@@ -13,7 +13,7 @@ UA = "Youhuyan-AVBox-Health/2.0"
 def extract_urls(value):
     found = []
     if isinstance(value, str):
-        found.extend(re.findall(r"https?://[^\\s,，;；\\]\\[\\}\"']+", value))
+        found.extend(re.findall(r"https?://[^\s,，;；\]\[}\"']+", value))
     elif isinstance(value, dict):
         for child in value.values():
             found.extend(extract_urls(child))
@@ -28,7 +28,6 @@ def probe(url):
         with urlopen(req, timeout=10) as response:
             return {"url": url, "reachable": True, "http_status": response.status}
     except HTTPError as exc:
-        # An HTTP response proves the host answered, but does not prove the API works.
         return {"url": url, "reachable": True, "http_status": exc.code, "note": "HTTP error response; API not verified"}
     except Exception as exc:
         return {"url": url, "reachable": False, "error": type(exc).__name__}
@@ -36,16 +35,13 @@ def probe(url):
 def main():
     with open(CONFIG, encoding="utf-8") as handle:
         config = json.load(handle)
-
-    errors = []
     if not isinstance(config, dict):
         raise ValueError("配置顶层必须是 JSON 对象")
     sites = config.get("sites")
     if not isinstance(sites, list) or not sites:
         raise ValueError("sites 必须是非空数组")
 
-    seen = set()
-    records = []
+    errors, seen, records = [], set(), []
     for index, site in enumerate(sites):
         if not isinstance(site, dict):
             errors.append(f"sites[{index}] 不是对象")
@@ -58,18 +54,13 @@ def main():
         if key in seen:
             errors.append(f"{key}: key 重复")
         seen.add(key)
-        if site.get("type") == 1 and not site.get("api"):
-            errors.append(f"{key}: CMS 源缺少 api")
-        if site.get("type") == 3 and not site.get("api"):
-            errors.append(f"{key}: Spider 源缺少 api")
-
+        if not site.get("api"):
+            errors.append(f"{key}: 缺少 api")
         urls = extract_urls(site.get("ext"))
         checks = [probe(url) for url in urls]
         records.append({
-            "key": key,
-            "type": site.get("type"),
-            "endpoint_count": len(urls),
-            "checks": checks,
+            "key": key, "type": site.get("type"),
+            "endpoint_count": len(urls), "checks": checks,
             "status": ("unknown" if not checks else
                        "reachable" if any(item["reachable"] for item in checks) else "unreachable")
         })
@@ -83,17 +74,16 @@ def main():
             "type_3_spider": sum(1 for item in sites if isinstance(item, dict) and item.get("type") == 3)
         },
         "validation": {"json_parse": "passed", "schema_errors": errors},
-        "health_policy": "HTTP 连通性不等于 API 可用、搜索成功、播放成功或 4K 实测；unknown 表示配置中未提取到可探测 URL。",
+        "health_policy": "HTTP 连通性不等于 API 可用、搜索成功、播放成功或 4K 实测；unknown 表示未提取到可探测 URL。",
         "sources": records,
-        "auto_import": "disabled: 新源必须先经过接口结构、广告跳转、搜索和播放人工/专项验证，不因名称含4K而自动加入。",
+        "auto_import": "disabled: 新源必须先经过接口结构、广告跳转、搜索和播放专项验证，不因名称含4K而自动加入。",
         "config_modified": False
     }
     with open(REPORT, "w", encoding="utf-8") as handle:
         json.dump(report, handle, ensure_ascii=False, indent=2)
-        handle.write("\\n")
+        handle.write("\n")
     print(json.dumps({
-        "total_sources": len(sites),
-        "schema_errors": len(errors),
+        "total_sources": len(sites), "schema_errors": len(errors),
         "reachable": sum(1 for item in records if item["status"] == "reachable"),
         "unreachable": sum(1 for item in records if item["status"] == "unreachable"),
         "unknown": sum(1 for item in records if item["status"] == "unknown"),
