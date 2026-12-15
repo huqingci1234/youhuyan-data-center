@@ -2078,5 +2078,16 @@
       3
     ],
     "note": "type=1 为标准 CMS 接口，适用于支持该格式的通用客户端；type=3 需要客户端支持相应 Spider 协议及匹配的 JAR，不保证所有客户端可用。"
-  }
+  },
+  "external_subscriptions": [
+    {
+      "name": "👉 🎥 御甲的影视接口",
+      "main": "https://tv.1788.space/",
+      "api": "https://tv.1788.space/api.php",
+      "backup": "https://i.12580.space/tv.json",
+      "qq_group": "956979768",
+      "format": "御TV订阅目录（返回 urls 订阅列表，不是 CMS 采集接口）",
+      "note": "主站用于查看订阅目录；api 为主站提供的 JSON 订阅列表接口；备用地址为独立 JSON 订阅列表。此项作为外部订阅目录保存，不伪装成 sites 中可直接采集的 CMS 源。"
+    }
+  ]
 }
