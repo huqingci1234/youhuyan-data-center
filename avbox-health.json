@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T15:46:04.137801+00:00",
+  "checked_at": "2026-12-16T08:46:07.774431+00:00",
   "config": "avbox-vod.json",
   "total_sources": 114,
   "source_type_counts": {
@@ -246,16 +246,16 @@
       "checks": [
         {
           "url": "http://xsayang.fun",
-          "reachable": true,
-          "http_status": 200
+          "reachable": false,
+          "error": "URLError"
         },
         {
           "url": "http://38.76.197.172:12521",
-          "reachable": true,
-          "http_status": 200
+          "reachable": false,
+          "error": "URLError"
         }
       ],
-      "status": "reachable"
+      "status": "unreachable"
     },
     {
       "key": "木偶",
@@ -323,16 +323,16 @@
       "checks": [
         {
           "url": "http://oo.sduc.site",
-          "reachable": true,
-          "http_status": 200
+          "reachable": false,
+          "error": "URLError"
         },
         {
           "url": "http://sd.sduc.site",
-          "reachable": true,
-          "http_status": 200
+          "reachable": false,
+          "error": "URLError"
         }
       ],
-      "status": "reachable"
+      "status": "unreachable"
     },
     {
       "key": "多多",
@@ -365,7 +365,7 @@
         {
           "url": "http://xhban.xyz",
           "reachable": false,
-          "error": "RemoteDisconnected"
+          "error": "URLError"
         },
         {
           "url": "http://38.76.197.172:16969",
@@ -533,23 +533,23 @@
         },
         {
           "url": "https://pomo4k.mom",
-          "reachable": true,
-          "http_status": 200
+          "reachable": false,
+          "error": "RemoteDisconnected"
         },
         {
           "url": "https://www.omo1.cc",
-          "reachable": true,
-          "http_status": 200
+          "reachable": false,
+          "error": "RemoteDisconnected"
         },
         {
           "url": "https://www.omo2.cc",
-          "reachable": true,
-          "http_status": 200
+          "reachable": false,
+          "error": "URLError"
         },
         {
           "url": "https://www.omo3.cc",
-          "reachable": true,
-          "http_status": 200
+          "reachable": false,
+          "error": "URLError"
         }
       ],
       "status": "reachable"
@@ -678,7 +678,7 @@
         {
           "url": "https://gzapi.unggfd5u.com",
           "reachable": true,
-          "http_status": 206
+          "http_status": 200
         }
       ],
       "status": "reachable"
