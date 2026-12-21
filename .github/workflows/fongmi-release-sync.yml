@@ -98,9 +98,10 @@ jobs:
              --arg published "$PUBLISHED" \
              --arg upstream "https://github.com/FongMi/Release/releases/tag/$TAG" \
              --arg mirror "https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG" \
+             --arg download_base "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG" \
              --arg source "https://github.com/FongMi/TV" \
              --argjson assets "$(jq '[.assets[] | select(.name | endswith(".apk")) | {name, size, sha256: (.digest // null)}]' "$WORK/release.json")" \
-             '. + {version: $tag, title: $title, published_at: $published, upstream_release: $upstream, mirror_release: $mirror, source_repository: $source, license: "GPL-3.0", assets: [$assets[] | . + {download_url: ($mirror + "/download/" + $tag + "/" + .name)}]}' \
+             '. + {version: $tag, title: $title, published_at: $published, upstream_release: $upstream, mirror_release: $mirror, source_repository: $source, license: "GPL-3.0", assets: [$assets[] | . + {download_url: ($download_base + "/" + .name)}]}' \
              <<< '{}' > fongmi-latest.json
 
           if [[ -n "$(git status --porcelain -- fongmi-latest.json)" ]]; then
