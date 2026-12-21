@@ -58,3 +58,14 @@
 后台每 30 分钟运行一次，也支持在 Actions 页面手动运行。巡检脚本会检查可从配置中识别出的站点地址；若发现明确失效的地址组，会尝试从最近 15 天内更新的公开 TVBox 配置中补入新的 type=3、标注 4K/高清/超清的候选源。现有源不会自动删除或改名，补源前会去重并校验 JSON 结构。
 
 **检测边界：** 部分 CSP 爬虫没有可直接探测的 URL，会列为 unknown；HTTP 连通不等于客户端能搜索、取播放地址或正常播放，也不等于实际视频达到 4K。候选源需在 AVBox 真机复测。GitHub Actions 定时任务可能因平台排队而延迟，不承诺“失效瞬间”自动修复。
+
+
+## FongMi 官方版本镜像
+
+- **自动同步工作流：** [FongMi 官方版本自动同步](https://github.com/huqingci1234/youhuyan-data-center/actions/workflows/fongmi-release-sync.yml)
+- **最新版本信息：** [fongmi-latest.json](https://raw.githubusercontent.com/huqingci1234/youhuyan-data-center/main/fongmi-latest.json)
+- **镜像下载 Releases：** [FongMi 镜像版本](https://github.com/huqingci1234/youhuyan-data-center/releases)
+- **官方上游：** [FongMi/Release](https://github.com/FongMi/Release)
+- **项目源码与 GPL-3.0 许可：** [FongMi/TV](https://github.com/FongMi/TV)
+
+该任务独立于 AVBox 巡检，不修改现有影视 JSON、Spider、JAR 或巡检脚本。每 6 小时检查一次官方最新 Release，也支持手动运行；下载 APK 后校验上游提供的 SHA-256（若上游提供），再上传到本仓库的 GitHub Releases，并更新 `fongmi-latest.json`。如果上游没有可用 APK、下载失败或校验不通过，本轮会失败退出，不更新最新版本元数据，保留此前成功版本。镜像为非官方副本，版本说明保留上游信息，并附项目 GPL-3.0 许可文本及源码仓库链接。
