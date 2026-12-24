@@ -1,35 +1,35 @@
 {
-  "version": "5.9.8",
-  "title": "5.9.8",
-  "published_at": "2026-12-21T05:28:25Z",
-  "upstream_release": "https://github.com/FongMi/Release/releases/tag/5.9.8",
-  "mirror_release": "https://github.com/huqingci1234/youhuyan-data-center/releases/tag/5.9.8",
+  "version": "5.9.9",
+  "title": "5.9.9",
+  "published_at": "2026-12-23T17:34:19Z",
+  "upstream_release": "https://github.com/FongMi/Release/releases/tag/5.9.9",
+  "mirror_release": "https://github.com/huqingci1234/youhuyan-data-center/releases/tag/5.9.9",
   "source_repository": "https://github.com/FongMi/TV",
   "license": "GPL-3.0",
   "assets": [
     {
       "name": "leanback-arm64_v8a.apk",
-      "size": 57935385,
-      "sha256": "sha256:41a73ac548e6023410893e0ab10fb275470601feb35084076ce91e1c33a2ddbd",
-      "download_url": "https://github.com/huqingci1234/youhuyan-data-center/releases/download/5.9.8/leanback-arm64_v8a.apk"
+      "size": 57991836,
+      "sha256": "sha256:d7b0ab4ef5b36bface521437f3bbe47a68e5f65f74add6f7c741135f1e25e4d4",
+      "download_url": "https://github.com/huqingci1234/youhuyan-data-center/releases/download/5.9.9/leanback-arm64_v8a.apk"
     },
     {
       "name": "leanback-armeabi_v7a.apk",
-      "size": 49145067,
-      "sha256": "sha256:c410a59e479b653a87c43cdd0a8626e38bc968b013f7f3d8a6ab44312768d308",
-      "download_url": "https://github.com/huqingci1234/youhuyan-data-center/releases/download/5.9.8/leanback-armeabi_v7a.apk"
+      "size": 49234286,
+      "sha256": "sha256:d5542ce1dac4907b6758f53b0bf1f3aa8fa0c65ab48b3d0aa05bf96696ecb83d",
+      "download_url": "https://github.com/huqingci1234/youhuyan-data-center/releases/download/5.9.9/leanback-armeabi_v7a.apk"
     },
     {
       "name": "mobile-arm64_v8a.apk",
-      "size": 57813698,
-      "sha256": "sha256:f1ed0b3cf80e6da0189373e106fbeb2c0a23b855b8dfcfaae4fc399eae9a0b9f",
-      "download_url": "https://github.com/huqingci1234/youhuyan-data-center/releases/download/5.9.8/mobile-arm64_v8a.apk"
+      "size": 57837413,
+      "sha256": "sha256:67a41fa4b3d85f46379bd6f35067fc41124bf4ddd2cf89b58f74f6e7a43a17df",
+      "download_url": "https://github.com/huqingci1234/youhuyan-data-center/releases/download/5.9.9/mobile-arm64_v8a.apk"
     },
     {
       "name": "mobile-armeabi_v7a.apk",
-      "size": 49023380,
-      "sha256": "sha256:766ac0fb412afddb8d43fd6164f8472be1daa328a503ec4d5f666d5b5953265a",
-      "download_url": "https://github.com/huqingci1234/youhuyan-data-center/releases/download/5.9.8/mobile-armeabi_v7a.apk"
+      "size": 49079863,
+      "sha256": "sha256:0b76754ddabb5c5b6ee8c77fb7ec9b0ba37507dd993f4873b538a81d1a5f7673",
+      "download_url": "https://github.com/huqingci1234/youhuyan-data-center/releases/download/5.9.9/mobile-armeabi_v7a.apk"
     }
   ]
 }
